@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ma Bible du Marketing d'Attraction — Brille & Vibre</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --black: #0D0D0D;
+  --white: #FAFAF5;
+  --cream: #F5F0E8;
+  --gold: #C9A84C;
+  --gold-light: #E8CC80;
+  --beige: #EDE8DF;
+  --pink: #F2C4B0;
+  --text: #1A1A1A;
+  --gray: #888;
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ===== COVER ===== */
+.cover {
+  background: var(--black);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 48px 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.cover::before {
+  content: '';
+  position: absolute;
+  top: -100px; right: -100px;
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(201,168,76,0.3) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.cover::after {
+  content: '';
+  position: absolute;
+  bottom: -80px; left: -80px;
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, rgba(242,196,176,0.2) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.cover-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  z-index: 1;
+}
+
+.cover-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--gold);
+  letter-spacing: 1px;
+}
+
+.cover-tag {
+  background: var(--gold);
+  color: var(--black);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 2px;
+}
+
+.cover-middle {
+  z-index: 1;
+  padding: 60px 0 40px;
+}
+
+.cover-eyebrow {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.cover-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(52px, 10vw, 80px);
+  font-weight: 900;
+  line-height: 0.95;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+
+.cover-title span {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.cover-title .outline {
+  -webkit-text-stroke: 2px var(--gold);
+  color: transparent;
+}
+
+.cover-subtitle {
+  margin-top: 28px;
+  font-size: 16px;
+  font-weight: 300;
+  color: rgba(250,250,245,0.6);
+  line-height: 1.6;
+  max-width: 420px;
+  border-left: 2px solid var(--gold);
+  padding-left: 16px;
+}
+
+.cover-pills {
+  display: flex;
+  gap: 10px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  border: 1px solid rgba(201,168,76,0.4);
+  color: rgba(250,250,245,0.7);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border-radius: 50px;
+}
+
+.cover-bottom {
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 24px;
+}
+
+.cover-toc {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cover-toc-item {
+  font-size: 12px;
+  color: rgba(250,250,245,0.4);
+  display: flex;
+  gap: 12px;
+}
+
+.cover-toc-item .num {
+  color: var(--gold);
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+}
+
+.cover-version {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  color: rgba(250,250,245,0.25);
+  text-align: right;
+}
+
+/* ===== LEGAL PAGE ===== */
+.legal-page {
+  background: var(--black);
+  padding: 60px 40px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.legal-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 24px;
+}
+
+.legal-text {
+  font-size: 12px;
+  line-height: 1.8;
+  color: rgba(250,250,245,0.4);
+  max-width: 520px;
+}
+
+.legal-text strong {
+  color: rgba(250,250,245,0.7);
+  font-weight: 500;
+}
+
+/* ===== INTRO PAGE ===== */
+.intro-page {
+  background: var(--beige);
+  padding: 80px 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.intro-page::before {
+  content: '"';
+  position: absolute;
+  top: -20px; left: 20px;
+  font-family: 'Playfair Display', serif;
+  font-size: 300px;
+  color: rgba(0,0,0,0.04);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.intro-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 32px;
+}
+
+.intro-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 6vw, 48px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--black);
+  margin-bottom: 32px;
+  position: relative;
+  z-index: 1;
+}
+
+.intro-heading em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.intro-body {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #3D3028;
+  max-width: 560px;
+  position: relative;
+  z-index: 1;
+}
+
+.intro-body p + p { margin-top: 20px; }
+
+.intro-body strong {
+  font-weight: 600;
+  color: var(--black);
+}
+
+/* ===== FICHE HEADER ===== */
+.fiche-header {
+  padding: 0 40px;
+  background: var(--black);
+  position: relative;
+  overflow: hidden;
+}
+
+.fiche-header-inner {
+  padding: 60px 0 50px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  position: relative;
+  z-index: 1;
+}
+
+.fiche-num {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.fiche-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 7vw, 58px);
+  font-weight: 900;
+  line-height: 1;
+  color: var(--white);
+}
+
+.fiche-title em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.fiche-title .outline-w {
+  -webkit-text-stroke: 2px rgba(250,250,245,0.3);
+  color: transparent;
+}
+
+.fiche-citation {
+  margin-top: 28px;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 16px;
+  color: rgba(250,250,245,0.5);
+  border-left: 2px solid var(--gold);
+  padding-left: 16px;
+  max-width: 480px;
+  line-height: 1.7;
+}
+
+.fiche-bg-num {
+  position: absolute;
+  right: -10px; bottom: -30px;
+  font-family: 'Playfair Display', serif;
+  font-size: 200px;
+  font-weight: 900;
+  color: rgba(255,255,255,0.03);
+  line-height: 1;
+  z-index: 0;
+}
+
+/* ===== FICHE CONTENT ===== */
+.fiche-content {
+  background: var(--cream);
+  padding: 56px 40px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--black);
+  margin: 48px 0 20px;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 40px; height: 2px;
+  background: var(--gold);
+}
+
+.section-title:first-child { margin-top: 0; }
+
+.body-text {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #3D3028;
+}
+
+.body-text + .body-text { margin-top: 16px; }
+.body-text strong { font-weight: 600; color: var(--black); }
+
+/* Bold callout */
+.callout {
+  background: var(--black);
+  color: var(--white);
+  padding: 28px 32px;
+  margin: 32px 0;
+  border-radius: 4px;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.5;
+  position: relative;
+}
+
+.callout::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 4px;
+  background: var(--gold);
+  border-radius: 4px 0 0 4px;
+}
+
+/* Gold callout */
+.callout-gold {
+  background: linear-gradient(135deg, #C9A84C, #E8CC80);
+  color: var(--black);
+  padding: 28px 32px;
+  margin: 32px 0;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Steps */
+.step-block {
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 8px;
+  padding: 28px 28px 28px 24px;
+  margin: 16px 0;
+  background: white;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.step-num {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--gold);
+  background: rgba(201,168,76,0.1);
+  padding: 6px 10px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  letter-spacing: 1px;
+}
+
+.step-content { flex: 1; }
+
+.step-title-s {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 8px;
+}
+
+.step-body {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* Arrows list */
+.arrow-list {
+  list-style: none;
+  margin: 16px 0;
+}
+
+.arrow-list li {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #3D3028;
+  padding: 6px 0 6px 24px;
+  position: relative;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.arrow-list li:last-child { border-bottom: none; }
+
+.arrow-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+/* Profil card */
+.profil-card {
+  background: var(--black);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 24px 0;
+}
+
+.profil-card-header {
+  padding: 20px 28px;
+  background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+  border-bottom: 2px solid var(--gold);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profil-card-num {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  color: var(--gold);
+  letter-spacing: 2px;
+}
+
+.profil-card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--white);
+  margin-top: 4px;
+}
+
+.profil-card-body {
+  padding: 24px 28px;
+}
+
+.profil-section-label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 10px;
+  margin-top: 20px;
+}
+
+.profil-section-label:first-child { margin-top: 0; }
+
+.profil-text {
+  font-size: 13px;
+  line-height: 1.7;
+  color: rgba(250,250,245,0.65);
+}
+
+.profil-insight {
+  background: rgba(201,168,76,0.12);
+  border: 1px solid rgba(201,168,76,0.3);
+  border-radius: 4px;
+  padding: 14px 16px;
+  margin-top: 8px;
+  font-size: 13px;
+  color: rgba(250,250,245,0.8);
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* Time slots */
+.time-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.time-slot {
+  background: white;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 8px;
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.time-hour {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+.time-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 6px;
+}
+
+.time-desc {
+  font-size: 11px;
+  color: var(--gray);
+  line-height: 1.5;
+}
+
+/* Big stat */
+.big-stat {
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  padding: 32px;
+  border-radius: 8px;
+  margin: 32px 0;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.big-stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 64px;
+  font-weight: 900;
+  color: var(--black);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.big-stat-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--black);
+  line-height: 1.5;
+}
+
+/* Levier cards */
+.levier {
+  background: white;
+  border-left: 4px solid var(--gold);
+  border-radius: 0 8px 8px 0;
+  padding: 24px 24px 24px 20px;
+  margin: 16px 0;
+}
+
+.levier-title {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.levier-text {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #3D3028;
+}
+
+/* Protocol summary */
+.protocol-step {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.protocol-step:last-child { border-bottom: none; }
+
+.protocol-num {
+  width: 32px;
+  height: 32px;
+  background: var(--black);
+  color: var(--gold);
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.protocol-text {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #3D3028;
+  padding-top: 6px;
+}
+
+/* Closing page */
+.closing-page {
+  background: var(--black);
+  padding: 80px 40px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.closing-page::before {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(201,168,76,0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.closing-eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.closing-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 7vw, 56px);
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--white);
+  margin-bottom: 32px;
+  position: relative;
+  z-index: 1;
+}
+
+.closing-title em {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.closing-text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: rgba(250,250,245,0.5);
+  max-width: 420px;
+  margin: 0 auto 48px;
+  position: relative;
+  z-index: 1;
+}
+
+.closing-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-style: italic;
+  color: var(--gold);
+  position: relative;
+  z-index: 1;
+}
+
+/* Section divider */
+.divider {
+  height: 1px;
+  background: rgba(0,0,0,0.08);
+  margin: 40px 0;
+}
+
+.page-break {
+  height: 2px;
+  background: var(--gold);
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .cover, .fiche-header, .fiche-content, .legal-page, .intro-page, .closing-page {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  .time-grid { grid-template-columns: 1fr; }
+  .big-stat { flex-direction: column; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== COVER ===== -->
+<div class="cover">
+  <div class="cover-top">
+    <div class="cover-brand">Brille & Vibre</div>
+    <div class="cover-tag">Version opérationnelle</div>
+  </div>
+
+  <div class="cover-middle">
+    <div class="cover-eyebrow">Guide de marketing d'attraction</div>
+    <div class="cover-title">
+      Ma<br>
+      <span>Bible</span><br>
+      du <span class="outline">Marketing</span>
+    </div>
+    <div class="cover-subtitle">
+      Énergie + Mécanique + Protocoles.<br>
+      Pour débutantes qui veulent des résultats.
+    </div>
+    <div class="cover-pills">
+      <div class="pill">5 fiches</div>
+      <div class="pill">Psychologie</div>
+      <div class="pill">Stratégie</div>
+      <div class="pill">Protocoles</div>
+    </div>
+  </div>
+
+  <div class="cover-bottom">
+    <div class="cover-toc">
+      <div class="cover-toc-item"><span class="num">01</span> La psychologie de l'achat</div>
+      <div class="cover-toc-item"><span class="num">02</span> Devenir une évidence</div>
+      <div class="cover-toc-item"><span class="num">03</span> Cibler les 3 profils</div>
+      <div class="cover-toc-item"><span class="num">04</span> Le système des 3 posts</div>
+      <div class="cover-toc-item"><span class="num">05</span> Le protocole d'engagement</div>
+    </div>
+    <div class="cover-version">brillevibre.com<br>© 2025</div>
+  </div>
+</div>
+
+<!-- ===== LEGAL ===== -->
+<div class="legal-page">
+  <div class="legal-title">Mentions légales & droits d'auteur</div>
+  <div class="legal-text">
+    Ce document est protégé par les lois françaises et internationales relatives au droit d'auteur et à la propriété intellectuelle.<br><br>
+    <strong>Toute reproduction, diffusion, revente ou modification, même partielle, est strictement interdite sans autorisation écrite préalable.</strong><br><br>
+    Il est notamment interdit de revendre ce contenu sans lien d'affiliation autorisé, d'en extraire des passages à des fins commerciales, ou de le diffuser publiquement.<br><br>
+    La seule façon autorisée de partager cet e-book est via le lien d'affiliation officiel fourni.
+  </div>
+</div>
+
+<!-- ===== INTRO ===== -->
+<div class="intro-page">
+  <div class="intro-label">Avant de commencer</div>
+  <div class="intro-heading">
+    Ce que tu tiens entre les mains<br>n'est pas un guide de plus.<br>
+    C'est une <em>mécanique</em>.
+  </div>
+  <div class="intro-body">
+    <p>Avant de créer du contenu. Avant de pitcher. Avant de poster. Tu dois comprendre ce qui se passe vraiment dans la tête de ta cliente quand elle achète.</p>
+    <p>Parce que si tu ne comprends pas ça, tu peux avoir la meilleure offre du monde. <strong>Ça ne servira à rien.</strong></p>
+    <p>Ces 5 fiches couvrent tout ce dont tu as besoin pour transformer ton contenu en ventes — pas en impressions, pas en likes. En ventes.</p>
+    <p><strong>Ce ne sont pas des théories. Ce sont des mécaniques testées, appliquées, prouvées.</strong> Il ne manque plus qu'une chose : toi qui passes à l'action.</p>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ===== FICHE 01 ===== -->
+<div class="fiche-header">
+  <div class="fiche-bg-num">01</div>
+  <div class="fiche-header-inner">
+    <div class="fiche-num">Fiche 01 — Psychologie</div>
+    <div class="fiche-title">
+      La psychologie<br>
+      de <em>l'achat</em>
+    </div>
+    <div class="fiche-citation">
+      « On n'achète pas un produit. On achète une sensation. »
+    </div>
+  </div>
+</div>
+
+<div class="fiche-content">
+
+  <div class="section-title">Le mécanisme en 4 temps</div>
+
+  <div class="step-block">
+    <div class="step-num">T.01</div>
+    <div class="step-content">
+      <div class="step-title-s">La douleur</div>
+      <div class="step-body">Elle vit quelque chose qui la pèse. Elle ne gagne pas assez. Elle s'épuise. Elle tourne en rond. Cette douleur, elle ne la verbalise pas forcément. Mais elle la ressent chaque jour.</div>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">T.02</div>
+    <div class="step-content">
+      <div class="step-title-s">La reconnaissance</div>
+      <div class="step-body">Elle tombe sur ton contenu. Tu décris exactement ce qu'elle vit. Elle se dit : <em>"c'est elle qui parle de moi"</em>. Ce moment de reconnaissance, c'est le début du lien. Sans ça, rien d'autre n'est possible.</div>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">T.03</div>
+    <div class="step-content">
+      <div class="step-title-s">La projection</div>
+      <div class="step-body">Elle commence à t'observer. Elle voit ce que tu es, ce que tu fais, ce que tu représentes. Et elle se projette. <em>"Si elle l'a fait... peut-être que moi aussi."</em> Ce n'est plus de l'admiration. C'est de l'identification. Et l'identification, c'est ce qui précède l'achat.</div>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">T.04</div>
+    <div class="step-content">
+      <div class="step-title-s">Le déclencheur</div>
+      <div class="step-body">Un post. Un mot. Une story. Quelque chose qu'elle lit et qui fait tilt. Pas parce que tu as forcé. Parce que tu étais là au bon moment, avec le bon message.</div>
+    </div>
+  </div>
+
+  <div class="callout-gold">
+    Tu n'es pas là pour convaincre. Tu es là pour déclencher.<br>
+    Convaincre, ça fatigue. Déclencher, c'est être au bon endroit, avec le bon message, pour la bonne personne.
+  </div>
+
+  <div class="section-title">Les 3 leviers psychologiques</div>
+
+  <div class="levier">
+    <div class="levier-title">Levier 01 — La preuve de similarité</div>
+    <div class="levier-text">Elle achète plus facilement chez quelqu'un qui lui <strong>ressemble</strong> que chez quelqu'un qu'elle admire de loin. Montre tes points communs avec elle. Pas tes résultats — ton parcours. Pas où tu es — d'où tu viens.</div>
+  </div>
+
+  <div class="levier">
+    <div class="levier-title">Levier 02 — La sécurité émotionnelle</div>
+    <div class="levier-text">Elle a peut-être déjà été déçue. Elle a besoin de sentir que cette fois c'est différent. Pas parce que tu le dis — parce qu'elle le <strong>ressent</strong> dans ta façon de communiquer. Ton ton, ta franchise, ta cohérence.</div>
+  </div>
+
+  <div class="levier">
+    <div class="levier-title">Levier 03 — L'urgence interne</div>
+    <div class="levier-text">Pas les fausses urgences. L'urgence interne, c'est quand elle se dit : <em>"j'en ai assez d'attendre."</em> Tu actives ça en parlant de <strong>conséquence</strong> — pas de peur. La nuance est essentielle.</div>
+  </div>
+
+  <div class="callout">
+    Ne dis pas : "si tu ne fais rien tu vas échouer." — C'est de la peur. Ça paralyse.<br><br>
+    Dis : "Dans 6 mois, si rien ne change, ta situation sera identique." — C'est de la lucidité. Ça mobilise.
+  </div>
+
+  <div class="body-text">
+    <strong>L'objectif n'est pas de lui faire peur. C'est de l'aider à voir clairement ce que l'inaction lui coûte. La lucidité, pas la panique.</strong>
+  </div>
+
+  <div style="margin-top: 40px; padding: 24px; border: 1px solid rgba(201,168,76,0.3); border-radius: 8px; background: rgba(201,168,76,0.05);">
+    <div style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 17px; color: var(--black); line-height: 1.6;">
+      « Ne vends jamais depuis l'énergie du manque. Vends depuis la conviction que ce que tu as peut changer la vie de quelqu'un. C'est là que tout bascule. »
+    </div>
+  </div>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ===== FICHE 02 ===== -->
+<div class="fiche-header">
+  <div class="fiche-bg-num">02</div>
+  <div class="fiche-header-inner">
+    <div class="fiche-num">Fiche 02 — Positionnement</div>
+    <div class="fiche-title">
+      Devenir une<br>
+      <em>évidence</em>
+    </div>
+    <div class="fiche-citation">
+      « Tu n'as pas besoin de convaincre. Tu as besoin que ce soit une évidence. »
+    </div>
+  </div>
+</div>
+
+<div class="fiche-content">
+
+  <div class="body-text">Une évidence, ça ne se force pas. Ça se construit. Avec trois choses : un message clair, une posture cohérente, et une présence régulière. <strong>Pas les trois séparément. Les trois ensemble, tous les jours.</strong></div>
+
+  <div class="section-title">Ton message — parle à une seule personne</div>
+
+  <div class="callout-gold">
+    La plus grande erreur des débutantes : essayer de parler à tout le monde.<br>
+    Résultat : elles ne touchent personne.
+  </div>
+
+  <div class="body-text">Ton message doit être tellement précis que la personne qui le lit se dit : <strong>"elle parle de moi"</strong>. Pas "ah oui c'est intéressant". Pas "ça peut servir à quelqu'un". <em>"Elle parle de moi."</em> C'est ça l'objectif.</div>
+
+  <div class="body-text" style="margin-top: 20px;">Pour ça, tu dois savoir exactement :</div>
+
+  <ul class="arrow-list" style="margin-top: 8px;">
+    <li>Quelle est sa douleur principale en ce moment ?</li>
+    <li>Quelle est sa peur secrète — celle qu'elle n'avoue à personne ?</li>
+    <li>Quel est son rêve — pas le rêve qu'elle poste sur Instagram, le vrai ?</li>
+    <li>Qu'est-ce qu'elle a déjà essayé sans résultat ?</li>
+  </ul>
+
+  <div class="body-text" style="margin-top: 16px;">Quand tu connais ces quatre choses, ton contenu devient magnétique. Parce qu'il touche ce que personne d'autre ne touche.</div>
+
+  <div class="section-title">Ta posture — incarne ce que tu vends</div>
+
+  <div class="body-text">Une posture d'autorité, ça ne veut pas dire être arrogante. <strong>Ça veut dire : tu sais ce que tu fais. Tu y crois. Et ça se sent.</strong></div>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin: 24px 0;">
+    <div style="background: white; border-radius: 8px; padding: 20px 16px; border-top: 3px solid var(--gold);">
+      <div style="font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px;">Ton offre</div>
+      <div style="font-size: 13px; color: #555; line-height: 1.5;">Parle avec conviction, pas avec excuses</div>
+    </div>
+    <div style="background: white; border-radius: 8px; padding: 20px 16px; border-top: 3px solid var(--gold);">
+      <div style="font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px;">Tes réponses</div>
+      <div style="font-size: 13px; color: #555; line-height: 1.5;">Avec clarté, pas avec hésitation</div>
+    </div>
+    <div style="background: white; border-radius: 8px; padding: 20px 16px; border-top: 3px solid var(--gold);">
+      <div style="font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px;">Ta présence</div>
+      <div style="font-size: 13px; color: #555; line-height: 1.5;">Régulière, cohérente, alignée</div>
+    </div>
+  </div>
+
+  <div class="section-title">Ta présence — la régularité crée l'autorité</div>
+
+  <div class="body-text">L'algorithme ne décide pas de tes ventes. <strong>Ton niveau de présence, oui.</strong></div>
+  <div class="body-text" style="margin-top: 12px;">Une personne achète rarement au premier contact. Elle a besoin de te voir, te lire, te sentir plusieurs fois avant de faire confiance. C'est pour ça que disparaître deux semaines et revenir avec un post de vente ne fonctionne pas.</div>
+
+  <div class="callout">
+    Pas la perfection. La régularité.<br><br>
+    Tu n'as pas besoin de poster 10 fois par jour. Tu as besoin de poster avec intention, tous les jours, même quand tu n'as pas envie. <em>Surtout quand tu n'as pas envie.</em>
+  </div>
+
+  <div class="section-title">Le test de clarté radical</div>
+
+  <div class="body-text">Ouvre ton profil. En 5 secondes, une inconnue doit comprendre 4 choses :</div>
+
+  <ul class="arrow-list" style="margin: 12px 0;">
+    <li>À qui tu parles</li>
+    <li>Quel problème tu règles</li>
+    <li>Quel résultat tu aides à atteindre</li>
+    <li>Comment commencer avec toi</li>
+  </ul>
+
+  <div class="callout-gold">
+    Si ce n'est pas limpide en 5 secondes → ton problème n'est pas le contenu. C'est ton positionnement.<br>
+    Tant que ce test n'est pas validé, inutile de poster plus. Poste mieux.
+  </div>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ===== FICHE 03 ===== -->
+<div class="fiche-header">
+  <div class="fiche-bg-num">03</div>
+  <div class="fiche-header-inner">
+    <div class="fiche-num">Fiche 03 — Ciblage</div>
+    <div class="fiche-title">
+      Les <em>3 profils</em><br>
+      qui achètent
+    </div>
+    <div class="fiche-citation">
+      « Tu n'as pas besoin de plus de visibilité. Tu as besoin de la bonne visibilité. »
+    </div>
+  </div>
+</div>
+
+<div class="fiche-content">
+
+  <div class="callout-gold">
+    Le problème n'est jamais l'offre. Le problème n'est jamais toi.<br>
+    Le problème, c'est que tu parles aux mauvaises personnes.
+  </div>
+
+  <!-- Profil 1 -->
+  <div class="profil-card">
+    <div class="profil-card-header">
+      <div>
+        <div class="profil-card-num">Profil 01</div>
+        <div class="profil-card-title">L'entrepreneurée invisible</div>
+      </div>
+      <div style="font-size: 28px;">👁️</div>
+    </div>
+    <div class="profil-card-body">
+      <div class="profil-section-label">Comment la reconnaître</div>
+      <ul class="arrow-list" style="margin: 0;">
+        <li style="color: rgba(250,250,245,0.6);">Poste des photos de ses produits dans le vide</li>
+        <li style="color: rgba(250,250,245,0.6);">Parle de son offre mais n'a aucun engagement</li>
+        <li style="color: rgba(250,250,245,0.6);">A entre 200 et 2000 abonnés, peu actifs</li>
+        <li style="color: rgba(250,250,245,0.6);">Booste des posts sans résultat</li>
+      </ul>
+      <div class="profil-section-label">Ce qui se passe dans sa tête</div>
+      <div class="profil-insight">Elle commence à douter d'elle. Elle se demande si elle n'est pas "faite pour ça". Elle a honte de ne pas avancer. Et elle cherche quelqu'un qui comprend ce qu'elle vit.</div>
+      <div class="profil-section-label">Comment lui parler</div>
+      <div class="profil-text">Ne lui parle pas de ta formation. Parle-lui de sa situation. <strong style="color: rgba(250,250,245,0.9);">"Tu as une offre qui mérite d'être vue. Le problème, c'est pas toi — c'est la stratégie."</strong></div>
+      <div class="profil-section-label">Déclencheur d'achat</div>
+      <div class="profil-text">La sécurité. Montre-lui le concret : ce qu'elle va apprendre, ce qu'elle va pouvoir appliquer.</div>
+    </div>
+  </div>
+
+  <!-- Profil 2 -->
+  <div class="profil-card">
+    <div class="profil-card-header">
+      <div>
+        <div class="profil-card-num">Profil 02</div>
+        <div class="profil-card-title">La créatrice sans offre</div>
+      </div>
+      <div style="font-size: 28px;">✨</div>
+    </div>
+    <div class="profil-card-body">
+      <div class="profil-section-label">Comment la reconnaître</div>
+      <ul class="arrow-list" style="margin: 0;">
+        <li style="color: rgba(250,250,245,0.6);">Publie régulièrement : citations, lifestyle, moments de vie</li>
+        <li style="color: rgba(250,250,245,0.6);">Souvent plus d'engagement que toi — mais zéro revenus</li>
+        <li style="color: rgba(250,250,245,0.6);">Elle a une communauté mais n'a jamais pensé à monétiser</li>
+      </ul>
+      <div class="profil-section-label">Ce qui se passe dans sa tête</div>
+      <div class="profil-insight">Elle ne sait même pas que c'est possible de gagner de l'argent avec ce qu'elle fait déjà. Personne ne lui a dit.</div>
+      <div class="profil-section-label">Comment lui parler</div>
+      <div class="profil-text"><strong style="color: rgba(250,250,245,0.9);">"Tu as déjà pensé à monétiser ce que tu partages ?"</strong> C'est tout. Ça ouvre la conversation. Et quand la conversation s'ouvre, tu n'as plus besoin de vendre.</div>
+      <div class="profil-section-label">Déclencheur d'achat</div>
+      <div class="profil-text">La révélation. Elle n'avait pas réalisé que ce qu'elle fait déjà a de la valeur.</div>
+    </div>
+  </div>
+
+  <!-- Profil 3 -->
+  <div class="profil-card">
+    <div class="profil-card-header">
+      <div>
+        <div class="profil-card-num">Profil 03</div>
+        <div class="profil-card-title">Celle qui attend encore</div>
+      </div>
+      <div style="font-size: 28px;">🔥</div>
+    </div>
+    <div class="profil-card-body">
+      <div class="profil-section-label">Comment la reconnaître</div>
+      <ul class="arrow-list" style="margin: 0;">
+        <li style="color: rgba(250,250,245,0.6);">A acheté une formation. A cru. Attend encore ses premières ventes</li>
+        <li style="color: rgba(250,250,245,0.6);">Pose des questions dans des groupes Facebook, des forums</li>
+        <li style="color: rgba(250,250,245,0.6);">Frustrée mais n'a pas abandonné — elle cherche encore</li>
+      </ul>
+      <div class="profil-section-label">Ce qui se passe dans sa tête</div>
+      <div class="profil-insight">Elle pense que le problème, c'est elle. Elle a honte d'avoir dépensé de l'argent pour rien. Et elle veut que quelqu'un lui prouve que ce n'est pas de sa faute.</div>
+
+      <div class="big-stat" style="margin: 16px 0;">
+        <div class="big-stat-num">60–70%</div>
+        <div class="big-stat-text">plus susceptible d'acheter à nouveau. Elle a déjà pris l'habitude de s'engager. Elle cherche encore. Elle veut que ça marche.</div>
+      </div>
+
+      <div class="profil-section-label">Comment lui parler</div>
+      <div class="profil-text"><strong style="color: rgba(250,250,245,0.9);">"Ce n'est pas toi le problème. C'est que tu n'avais pas encore la bonne méthode."</strong> Et tu lui prouves avec du concret.</div>
+      <div class="profil-section-label">Déclencheur d'achat</div>
+      <div class="profil-text">La réparation. Elle veut réparer quelque chose — sa confiance, son investissement, son rêve. Sois celle qui lui donne cette opportunité.</div>
+    </div>
+  </div>
+
+  <div style="margin-top: 32px; padding: 24px; border: 1px solid rgba(201,168,76,0.3); border-radius: 8px; background: rgba(201,168,76,0.05);">
+    <div style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 17px; color: var(--black); line-height: 1.6;">
+      « Tu n'as pas besoin de parler à 10 000 personnes. Tu as besoin de parler aux bonnes 10. Chirurgicalement. »
+    </div>
+  </div>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ===== FICHE 04 ===== -->
+<div class="fiche-header">
+  <div class="fiche-bg-num">04</div>
+  <div class="fiche-header-inner">
+    <div class="fiche-num">Fiche 04 — Contenu</div>
+    <div class="fiche-title">
+      Le système<br>
+      des <em>3 posts</em>
+    </div>
+    <div class="fiche-citation">
+      « Certaines vendent en 3 jours. D'autres postent 6 mois sans résultat. La différence : une stratégie de relation, pas juste de contenu. »
+    </div>
+  </div>
+</div>
+
+<div class="fiche-content">
+
+  <div class="body-text">Ce système couvre les 3 étapes psychologiques que traverse ta cliente avant d'acheter : <strong>le lien, la confiance, et l'évidence.</strong></div>
+
+  <div class="section-title">Post 1 — Le lien</div>
+  <div class="callout-gold">Objectif : qu'elle se dise "elle parle de moi".</div>
+
+  <div class="body-text">Ce post n'est pas un post parfait. C'est un post <strong>vrai</strong>. Humain. Imparfait si nécessaire.</div>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0;">
+    <div style="background: white; border-radius: 8px; padding: 16px 20px;">
+      <div style="font-size: 11px; font-weight: 700; color: #22c55e; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 10px;">✓ Ce que tu peux faire</div>
+      <ul class="arrow-list" style="margin: 0;">
+        <li>Un moment de ta vie de maman, femme, entrepreneuse</li>
+        <li>Un struggle que tu as vécu et ce qu'il t'a appris</li>
+        <li>Une pensée qui t'a traversée ce matin</li>
+        <li>Un message mindset qui te touche vraiment</li>
+      </ul>
+    </div>
+    <div style="background: white; border-radius: 8px; padding: 16px 20px;">
+      <div style="font-size: 11px; font-weight: 700; color: #ef4444; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 10px;">✗ Ce que tu évites</div>
+      <ul class="arrow-list" style="margin: 0;">
+        <li>Une liste de conseils génériques</li>
+        <li>Un post "inspirational" vide de sens</li>
+        <li>Quelque chose que n'importe qui pourrait écrire</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-title">Post 2 — La confiance</div>
+  <div class="callout-gold">Objectif : qu'elle se dise "elle sait de quoi elle parle".</div>
+
+  <div class="body-text">Tu n'as pas besoin de 10 ans d'expérience. La valeur ne vient pas de ton ancienneté. Elle vient de ta capacité à rendre les choses claires pour quelqu'un qui est là où tu étais avant.</div>
+
+  <div class="callout">Règle d'or : une seule idée par post. Pas cinq conseils. Pas un guide complet.<br><br><em>Une idée, développée, expliquée, appliquée.</em></div>
+
+  <div class="section-title">Post 3 — L'évidence</div>
+  <div class="callout-gold">Objectif : qu'elle se dise "c'est pour moi".</div>
+
+  <div class="body-text">Ce post parle de ton offre. Mais pas comme un argumentaire de vente. Comme une conversation.</div>
+
+  <ul class="arrow-list" style="margin: 16px 0;">
+    <li>Décris exactement à qui s'adresse la formation — avec ses propres mots</li>
+    <li>Raconte pourquoi tu l'as choisie, toi — ce qui t'a convaincue</li>
+    <li>Parle du coût de l'inaction — ce que ça coûte de ne rien faire</li>
+    <li>Explique ce qu'elle va pouvoir faire dès la première semaine</li>
+  </ul>
+
+  <div class="body-text"><strong>Tu proposes. Tu ne pousses pas.</strong></div>
+
+  <div class="section-title">La règle absolue</div>
+
+  <div class="callout-gold">
+    Les 3 posts d'une même journée parlent au même profil.<br>
+    Tu choisis un profil. Tu martèles. Tu répètes. Tu incarnes.<br>
+    C'est la répétition ciblée qui crée l'évidence — pas la diversité des messages.
+  </div>
+
+  <div class="section-title">Comment organiser ta journée</div>
+
+  <div class="time-grid">
+    <div class="time-slot">
+      <div class="time-hour">7h – 9h</div>
+      <div class="time-label">Post Connexion</div>
+      <div class="time-desc">Elle commence sa journée, elle est réceptive aux émotions</div>
+    </div>
+    <div class="time-slot">
+      <div class="time-hour">12h – 14h</div>
+      <div class="time-label">Post Valeur</div>
+      <div class="time-desc">Elle scrolle pendant sa pause, elle consomme de l'information</div>
+    </div>
+    <div class="time-slot">
+      <div class="time-hour">19h – 21h</div>
+      <div class="time-label">Post Offre</div>
+      <div class="time-desc">Elle est dans un état de détente, c'est là que les décisions se prennent</div>
+    </div>
+  </div>
+
+  <div class="section-title">La règle des plateformes</div>
+  <div class="body-text" style="margin-bottom: 16px;"><strong>Un contenu = plusieurs endroits. Pas plus de travail — plus de diffusion.</strong></div>
+
+  <ul class="arrow-list">
+    <li>Instagram → Facebook automatiquement</li>
+    <li>Ta légende Instagram → reformulée en post Threads</li>
+    <li>Ton reel → republié sur TikTok avec un caption plus direct</li>
+    <li>Ton reel TikTok → recyclé sur YouTube Shorts</li>
+  </ul>
+
+  <div style="margin-top: 20px; background: white; border-radius: 8px; padding: 20px 24px; border-left: 4px solid var(--gold);">
+    <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--gold); margin-bottom: 8px;">💡 Astuce</div>
+    <div style="font-size: 14px; color: #555; line-height: 1.6;">ChatGPT t'aide à reformuler. Donne-lui le post et dis-lui : <em>"reformule pour TikTok, ton plus direct, phrase courte"</em>. C'est 2 minutes de travail supplémentaire pour doubler ta présence.</div>
+  </div>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ===== FICHE 05 ===== -->
+<div class="fiche-header">
+  <div class="fiche-bg-num">05</div>
+  <div class="fiche-header-inner">
+    <div class="fiche-num">Fiche 05 — Protocole</div>
+    <div class="fiche-title">
+      Le protocole<br>
+      d'<em>engagement</em><br>
+      <span class="outline-w">ciblé</span>
+    </div>
+    <div class="fiche-citation">
+      « Tu n'as pas besoin de courir après les gens. Tu as besoin d'être là, au bon endroit, au bon moment, avec la bonne intention. »
+    </div>
+  </div>
+</div>
+
+<div class="fiche-content">
+
+  <div class="body-text">Je vais être honnête : ce n'est pas la stratégie que je préfère. C'est celle que j'ai utilisée une ou deux semaines au tout début.</div>
+  <div class="body-text" style="margin-top: 12px;"><strong>Mais si tu démarres sans audience, sans résultats, sans preuve sociale... c'est souvent là que se cache ta première vente.</strong></div>
+
+  <div class="callout-gold">
+    L'engagement ciblé, c'est aller vers les bonnes personnes — avant qu'elles viennent vers toi.<br>
+    Pas pour pitcher. Pas pour vendre. Pour créer un premier contact humain.
+  </div>
+
+  <div class="section-title">Étape 1 — Identifier les bons profils</div>
+
+  <div class="body-text">Où les trouver :</div>
+  <ul class="arrow-list" style="margin: 12px 0 20px;">
+    <li>Dans les commentaires de comptes dans ton domaine</li>
+    <li>Dans les hashtags : #mamapreneure #businessenligne #indépendancefinancière</li>
+    <li>Dans les groupes Facebook sur le business en ligne</li>
+    <li>Parmi celles qui interagissent avec du contenu proche du tien</li>
+  </ul>
+
+  <div class="body-text">Les signaux qui indiquent qu'elle est prête :</div>
+  <ul class="arrow-list" style="margin: 12px 0;">
+    <li>Elle parle de liberté financière, de plan B, de changer de vie</li>
+    <li>Elle a récemment posté quelque chose sur sa frustration ou son envie de changement</li>
+    <li>Elle commente des posts de business sans avoir l'air d'en faire un</li>
+  </ul>
+
+  <div class="section-title">Étape 2 — Le premier contact</div>
+
+  <div class="callout">
+    Règle absolue : ne pitche jamais au premier contact. Jamais.<br><br>
+    Le premier contact, c'est un geste humain. Pas une ouverture commerciale.
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">01</div>
+    <div class="step-content">
+      <div class="step-title-s">Liker avec intention</div>
+      <div class="step-body">Pas juste le dernier post — deux ou trois. Elle va remarquer que tu es vraiment là.</div>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">02</div>
+    <div class="step-content">
+      <div class="step-title-s">Commenter avec intention</div>
+      <div class="step-body">Pas "trop beau" ou un emoji. Une vraie réaction. <em>"Ce que tu partages ici... je me suis reconnue. Surtout la partie sur [x]."</em> Elle va aller sur ton compte.</div>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">03</div>
+    <div class="step-content">
+      <div class="step-title-s">Réagir à une story</div>
+      <div class="step-body">Pas "sympa". Quelque chose de vrai qui montre que tu as vraiment regardé.</div>
+    </div>
+  </div>
+
+  <div class="section-title">Étape 3 — Ouvrir la conversation</div>
+
+  <div class="body-text">Si elle réagit à ton commentaire ou te suit, attends <strong>24 à 48 heures</strong>. Laisse le lien s'installer.</div>
+
+  <div style="background: var(--black); border-radius: 8px; padding: 24px 28px; margin: 24px 0;">
+    <div style="font-size: 10px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 16px;">Message d'ouverture idéal</div>
+    <div style="font-size: 14px; color: rgba(250,250,245,0.7); line-height: 1.8; font-style: italic; border-left: 2px solid var(--gold); padding-left: 16px;">
+      "Coucou [prénom], j'ai vu ton contenu sur [sujet] et j'ai adoré. Tu fais ça depuis longtemps ?"<br><br>
+      Ou : "Ton post sur [sujet] m'a vraiment touchée. Est-ce que tu es en train de construire un business autour de ça ?"
+    </div>
+  </div>
+
+  <div class="body-text">Tu poses une question ouverte. Tu ne parles pas de toi. <strong>Tu t'intéresses à elle.</strong></div>
+
+  <div class="section-title">Étape 4 — La proposition naturelle</div>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 20px 0;">
+    <div style="background: #fee2e2; border-radius: 8px; padding: 20px; border-top: 3px solid #ef4444;">
+      <div style="font-size: 11px; font-weight: 700; color: #ef4444; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 10px;">✗ Ne dis pas</div>
+      <div style="font-size: 14px; color: #555; font-style: italic; line-height: 1.6;">"J'ai une formation qui pourrait t'intéresser."</div>
+    </div>
+    <div style="background: #dcfce7; border-radius: 8px; padding: 20px; border-top: 3px solid #22c55e;">
+      <div style="font-size: 11px; font-weight: 700; color: #22c55e; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 10px;">✓ Dis plutôt</div>
+      <div style="font-size: 14px; color: #555; font-style: italic; line-height: 1.6;">"Ce que tu décris, c'est exactement ce que j'ai vécu. Ce qui m'a débloquée, c'est [x]. Tu veux que je t'explique ?"</div>
+    </div>
+  </div>
+
+  <div class="section-title">Le protocole complet</div>
+
+  <div class="protocol-step">
+    <div class="protocol-num">1</div>
+    <div class="protocol-text">Identifier <strong>5 à 10 profils qualifiés</strong> par jour</div>
+  </div>
+  <div class="protocol-step">
+    <div class="protocol-num">2</div>
+    <div class="protocol-text">Liker + commenter avec intention (pas plus de 5 comptes par jour)</div>
+  </div>
+  <div class="protocol-step">
+    <div class="protocol-num">3</div>
+    <div class="protocol-text">Observer pendant <strong>24 à 48 heures</strong> — est-ce qu'elle réagit ? Est-ce qu'elle te suit ?</div>
+  </div>
+  <div class="protocol-step">
+    <div class="protocol-num">4</div>
+    <div class="protocol-text">Si oui : ouvrir la conversation en DM avec une question ouverte et sincère</div>
+  </div>
+  <div class="protocol-step">
+    <div class="protocol-num">5</div>
+    <div class="protocol-text"><strong>Écouter.</strong> Pas pitcher. Laisser la conversation aller là où elle va.</div>
+  </div>
+  <div class="protocol-step">
+    <div class="protocol-num">6</div>
+    <div class="protocol-text">Si une douleur émerge : proposer naturellement, en montrant que tu comprends</div>
+  </div>
+
+  <div class="callout-gold" style="margin-top: 32px;">
+    ⏱ Temps à y consacrer : 20 à 30 minutes par jour maximum.<br>
+    Sur une seule plateforme. Qualité avant quantité.
+  </div>
+
+</div>
+
+<!-- ===== CLOSING ===== -->
+<div class="closing-page">
+  <div class="closing-eyebrow">Tu as maintenant les 5 piliers</div>
+  <div class="closing-title">
+    Il ne manque plus<br>
+    qu'une chose.<br>
+    <em>Toi.</em>
+  </div>
+  <div class="closing-text">
+    L'énergie. L'évidence. Le ciblage. Le système de contenu. Le protocole.<br><br>
+    Ce ne sont pas des théories. Ce sont des mécaniques qui fonctionnent — testées, appliquées, prouvées.<br><br>
+    Il ne manque plus qu'une chose : toi qui passes à l'action.
+  </div>
+  <div class="closing-brand">Brille & Vibre</div>
+</div>
+
+</body>
+</html>
